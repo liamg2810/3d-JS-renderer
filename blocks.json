@@ -247,5 +247,19 @@
 		},
 		"transparent": false,
 		"illumination": 0
+	},
+
+	"iron_block": {
+		"code": 19,
+		"texture": {
+			"top": 28,
+			"bottom": 28,
+			"front": 28,
+			"back": 28,
+			"left": 28,
+			"right": 28
+		},
+		"transparent": false,
+		"illumination": 0
 	}
 }
